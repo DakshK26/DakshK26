@@ -13,7 +13,7 @@ Previous:
 
 ## 🌐 Socials
 
-[![Website](https://img.shields.io/badge/dakshkhanna.com-000000?logo=safari&logoColor=white)](https://dakshkhanna.com)
+[![Website](https://img.shields.io/badge/portfolio-000000?logo=safari&logoColor=white)](https://dakshkhanna.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/daksh-khanna-1aa9aa204)
 [![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:daksh.khanna@mail.utoronto.ca)
 [![Google Scholar](https://img.shields.io/badge/Google%20Scholar-4285F4?logo=googlescholar&logoColor=white)](https://scholar.google.ca/citations?user=mD3hbogAAAAJ&hl=en)
