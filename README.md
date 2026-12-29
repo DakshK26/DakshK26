@@ -6,10 +6,10 @@
 🔬 Computer Systems Researcher @ Harvard University (Data & AI Systems Lab)  
 🎓 Computer Engineering student @ University of Toronto (Minor in Artificial Intelligence)
 
-**Previous**
-- ⏳ Machine Learning Researcher @ Carnegie Mellon University (Time-Series Foundation Models)
-- ⚙️ Software Engineer Intern @ Solink (MLOps)
-- ⚡ Machine Learning Researcher @ University of Toronto (Optimization & Energy Systems)
+Previous:  
+⏳ Machine Learning Researcher @ Carnegie Mellon University (Time-Series Foundation Models)  
+⚙️ Software Engineer Intern @ Solink (MLOps)  
+⚡ Machine Learning Researcher @ University of Toronto (Optimization & Energy Systems)
 
 ## 🌐 Socials
 
