@@ -8,7 +8,7 @@
 
 Previous:  
 ⏳ Machine Learning Researcher @ Carnegie Mellon University (Time-Series Foundation Models)  
-⚙️ Software Engineer Intern @ Solink (MLOps)  
+⚙️ Software Engineer Intern @ Solink (Machine Learning Operations Department)  
 ⚡ Machine Learning Researcher @ University of Toronto (Optimization & Energy Systems)
 
 ## 🌐 Socials
