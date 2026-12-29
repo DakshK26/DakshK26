@@ -2,10 +2,14 @@
 
 👋 Hi, I'm **Daksh Khanna**
 
-💼 Incoming Quantitative Developer Intern @ Marshall Wace  
-🔬 Computer Systems Researcher @ Harvard University  
-🎓 Computer Engineering student @ University of Toronto (Minor in Artificial Intelligence)  
-⏪ Prev: ML Researcher @ Carnegie Mellon University · SWE Intern @ Solink · ML Researcher @ University of Toronto
+📈 Incoming Quantitative Developer Intern @ Marshall Wace  
+🔬 Computer Systems Researcher @ Harvard University (Data & AI Systems Lab)  
+🎓 Computer Engineering student @ University of Toronto (Minor in Artificial Intelligence)
+
+**Previous**
+- ⏳ Machine Learning Researcher @ Carnegie Mellon University (Time-Series Foundation Models)
+- ⚙️ Software Engineer Intern @ Solink (MLOps)
+- ⚡ Machine Learning Researcher @ University of Toronto (Optimization & Energy Systems)
 
 ## 🌐 Socials
 
